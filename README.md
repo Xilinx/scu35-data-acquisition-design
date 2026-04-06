@@ -19,7 +19,7 @@ This repository provides all the sources to build the design.
 
 ## Documentation
 
-The Design is supported by documentation in [XD347](https://docs.amd.com/access/sources/ftml/map?Doc_Version=2025.1%20English&url=xd346-scu35-dataacquisition-trd)
+The Design is supported by documentation in [XD347](https://docs.amd.com/access/sources/ftml/map?Doc_Version=2025.1%20English&url=xd347-scu35-dataacquisition-trd)
 
 ## Design Tools
 
